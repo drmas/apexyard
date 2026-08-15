@@ -77,3 +77,12 @@ workspace/*/
 # `git status` shows them as untracked symlinks — leave them alone.
 # If you absolutely want to suppress the untracked-symlink line, add the
 # specific name to .git/info/exclude on each clone.
+
+# -----------------------------------------------------------------------------
+# Split-portfolio mode (v2) — these live in the private sibling repo
+# (drmas/apexyard-portfolio) and must never be tracked in this public fork.
+# Path resolution is configured in .claude/project-config.json → portfolio.
+# -----------------------------------------------------------------------------
+apexyard.projects.yaml
+projects
+workspace
